@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Talapareria LesCab</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f3ee;color:#1d1a16}
+  header{background:linear-gradient(135deg,#b45309,#92400e);color:#fff;padding:56px 20px 44px;text-align:center}
+  header h1{font-size:clamp(2rem,6vw,3.4rem);letter-spacing:.5px}
+  header p{margin-top:10px;opacity:.92;font-size:1.05rem}
+  nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e7dfd3;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px}
+  nav a{color:#92400e;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:999px;background:#fdf3e7}
+  nav a:hover{background:#fde8cf}
+  main{max-width:1050px;margin:0 auto;padding:28px 18px 60px}
+  section{margin-top:38px}
+  section h2{font-size:1.7rem;color:#92400e;border-bottom:3px solid #f59e0b;display:inline-block;padding-bottom:4px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:18px}
+  .card{background:#fff;border:1px solid #eadfce;border-radius:16px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .card .icon{font-size:2rem}
+  .card h3{margin:10px 0 6px;font-size:1.1rem}
+  .card p{color:#5c554b;line-height:1.45;font-size:.95rem}
+  .tag{display:inline-block;margin-top:12px;background:#fef3c7;color:#92400e;font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px}
+  .sizes{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .sizes span{background:#f3ede2;border-radius:8px;padding:4px 9px;font-size:.85rem;font-weight:600}
+  footer{background:#1d1a16;color:#e8e0d2;text-align:center;padding:28px 16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🔧 Talapareria LesCab</h1>
+  <p>Todo para pintar, lijar, sellar y sujetar, en un solo lugar.</p>
+</header>
+<nav>
+  <a href="#pinturas">Pinturas</a>
+  <a href="#brochas">Brochas</a>
+  <a href="#lijas">Lijas</a>
+  <a href="#silicones">Silicones</a>
+  <a href="#cinchos">Cinchos</a>
+</nav>
+<main>
+
+  <section id="pinturas">
+    <h2>Pinturas</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🎨</div>
+        <h3>Pintura en aerosol Comex</h3>
+        <p>Pintura en aerosol Comex, ideal para retoques y trabajos rápidos con acabado parejo.</p>
+        <span class="tag">Comex</span>
+      </article>
+      <article class="card">
+        <div class="icon">🪣</div>
+        <h3>Bote de pintura Comex 19 litros</h3>
+        <p>Bote grande de pintura Comex de 19 litros, para pintar cuartos, fachadas y proyectos completos.</p>
+        <span class="tag">Comex · 19 L</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="brochas">
+    <h2>Brochas</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🖌️</div>
+        <h3>Brochas Surtek</h3>
+        <p>Brochas Surtek en todas las medidas, desde una pulgada hasta 4 pulgadas, para detalle o para cubrir superficies grandes.</p>
+        <div class="sizes"><span>1"</span><span>1½"</span><span>2"</span><span>2½"</span><span>3"</span><span>4"</span></div>
+        <span class="tag">Surtek</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="lijas">
+    <h2>Lijas</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🧽</div>
+        <h3>Lijas de agua Pandeli</h3>
+        <p>Lijas de agua marca Pandeli en diferentes granos, desde 120 hasta 600, para desbastar y dejar acabados finos.</p>
+        <div class="sizes"><span>120</span><span>180</span><span>220</span><span>320</span><span>400</span><span>600</span></div>
+        <span class="tag">Pandeli · De agua</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="silicones">
+    <h2>Silicones</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🧴</div>
+        <h3>Silicón Sista 300 ml</h3>
+        <p>Silicón marca Sista de 300 ml para sellar juntas y uniones. Disponible en tres colores.</p>
+        <div class="sizes"><span>Blanco</span><span>Transparente</span><span>Negro</span></div>
+        <span class="tag">Sista · 300 ml</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="cinchos">
+    <h2>Cinchos</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🔗</div>
+        <h3>Bolsa de cinchos Surtek</h3>
+        <p>Bolsa de cinchos marca Surtek con 50 piezas, para sujetar cables y amarrar de todo.</p>
+        <span class="tag">Surtek · 50 piezas</span>
+      </article>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <p><strong>Talapareria LesCab</strong> · Pinturas, brochas, lijas, silicones y cinchos</p>
+</footer>
+</body>
+</html>
